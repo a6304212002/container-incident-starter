@@ -76,3 +76,13 @@ Contact the seller through the Gumroad product page or your Gumroad receipt.
 ## License
 
 MIT. See `LICENSE`.
+
+## Related Field Guides & Companion Kits
+
+- [Container CrashLoopBackOff and OOMKilled first 10 minutes: field guide](https://github.com/a6304212002/dev-incident-tools/blob/main/guides/06-container-crashloop-oom-first-10-min.md)
+- [All field guides](https://github.com/a6304212002/dev-incident-tools/tree/main/guides)
+- Companion MIT starters:
+  - [Git Recovery Starter](https://github.com/a6304212002/git-recovery-starter)
+  - [Database Incident Starter](https://github.com/a6304212002/db-incident-starter)
+  - [Incident Command Starter](https://github.com/a6304212002/incident-command-starter)
+  - [Release Gate Starter](https://github.com/a6304212002/release-gate-starter)
